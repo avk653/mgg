@@ -226,3 +226,95 @@ footer {
   vertical-align: middle;
   margin-left: 15px;
 }
+.win-modal {
+  display: none;
+  position: fixed;
+  z-index: 10000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(3, 18, 4, 0.95);
+  animation: fadeIn 0.3s;
+}
+
+.win-modal-content {
+  background-color: #031204;
+  border: 5px solid #29f237;
+  margin: 15% auto;
+  padding: 40px;
+  width: 80%;
+  max-width: 500px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 0 30px #29f237;
+  animation: slideDown 0.5s;
+}
+
+.win-title {
+  color: #29f237;
+  font-size: 48px;
+  margin: 0 0 20px 0;
+  animation: textShadow 1.6s infinite;
+  text-shadow: 0 0 10px #29f237;
+}
+
+.win-message {
+  color: #29f237;
+  font-size: 24px;
+  margin: 20px 0;
+}
+
+.win-score {
+  color: #29f237;
+  font-size: 28px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+.win-button {
+  background-color: #29f237;
+  color: #031204;
+  border: 3px solid #29f237;
+  padding: 15px 40px;
+  font-size: 20px;
+  font-family: Courier New;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-top: 20px;
+  transition: all 0.3s;
+}
+
+.win-button:hover {
+  background-color: #031204;
+  color: #29f237;
+  box-shadow: 0 0 20px #29f237;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideDown {
+  from { 
+    transform: translateY(-100px);
+    opacity: 0;
+  }
+  to { 
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.filledsquare.marked {
+  background-color: #29f237;
+  color: #031204;
+  border-color: #1ac426;
+}
+
+.filledsquare.marked .numStat {
+  font-weight: bold;
+  text-shadow: none;
+}
